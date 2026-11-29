@@ -13,7 +13,7 @@
 
 ## 🚀 Proyectos destacados
 
-### [PartePro](https://github.com/juancasano/partepro) — Presupuestos y partes de trabajo
+### [ParteNova](https://github.com/juancasano/partenova) — Presupuestos y partes de trabajo
 
 Aplicación web instalable y Android para autónomos. Convierte presupuestos en partes con fotos, firma del cliente y PDF para compartir.
 
@@ -21,7 +21,7 @@ Aplicación web instalable y Android para autónomos. Convierte presupuestos en 
 - **AWS EC2 y S3 privado**, con Docker Compose y enlaces temporales de descarga.
 - **GitHub Actions** comprueba Laravel, Angular, el flujo en Chromium y la compilación de Android.
 
-**[Código y documentación](https://github.com/juancasano/partepro)** · **[Pruebas automatizadas](https://github.com/juancasano/partepro/actions/workflows/ci.yml)**
+**[Código y documentación](https://github.com/juancasano/partenova)** · **[Pruebas automatizadas](https://github.com/juancasano/partenova/actions/workflows/ci.yml)**
 
 ### 🛍️ [Camiglobo Barcelona](https://github.com/juancasano/camiglobo) — E-commerce de camisetas personalizadas
 
@@ -87,7 +87,7 @@ Tienda online completa que he desarrollado de principio a fin, en producción re
 
 Tras más de **17 años en el sector de la ferretería industrial y oficios técnicos** (albañilería, electricidad, fontanería y pintura), decidí dar un giro profesional y formarme en algo que siempre me había interesado: el desarrollo web.
 
-Hoy soy desarrollador full stack con **Camiglobo en producción y PartePro desplegado en AWS**. Vengo de un sector donde la responsabilidad y el trato directo con cliente son el día a día — esa madurez la traigo conmigo al desarrollo de software.
+Hoy soy desarrollador full stack con **Camiglobo en producción y ParteNova desplegado en AWS**. Vengo de un sector donde la responsabilidad y el trato directo con cliente son el día a día — esa madurez la traigo conmigo al desarrollo de software.
 
 ---
 
@@ -103,7 +103,7 @@ Busco mi primera oportunidad como **desarrollador junior** (full stack, frontend
 
 | Repo | Descripción |
 |------|-------------|
-| **[partepro](https://github.com/juancasano/partepro)** | App web y Android para presupuestos y partes firmados, desplegada en AWS |
+| **[partenova](https://github.com/juancasano/partenova)** | App web y Android para presupuestos y partes firmados, desplegada en AWS |
 | **[camiglobo](https://github.com/juancasano/camiglobo)** 🚀 | Reestructura MVC / demo de arquitectura del e-commerce (no es el deploy) |
 | **[aplicacionfitness-angular](https://github.com/juancasano/aplicacionfitness-angular)** 💪 | App Angular (TypeScript) de rutinas/ejercicios — versiones v1–v9 + Supabase |
 | **[juancasano.github.io](https://github.com/juancasano/juancasano.github.io)** 🌐 | Portafolio personal y CV descargable |
