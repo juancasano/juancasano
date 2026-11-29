@@ -67,6 +67,9 @@ Tienda online completa que he desarrollado de principio a fin, en producción re
 
 ## 🎓 Formación
 
+- **Desarrollo web Back End** — CIFO L’Hospitalet · Inicio 3 dic. 2026 · 300 h
+  PHP, Laravel y MariaDB.
+
 - ✅ **Servicios en la nube con Amazon Web Services (AWS)** — oct. – nov. 2026
   Fundació IDFO · Informática Avanzada · Formación ocupacional (40h)
 
