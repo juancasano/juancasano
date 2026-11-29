@@ -89,7 +89,7 @@ Hoy soy desarrollador full stack con **Camiglobo en producción y PartePro despl
 
 ## 🎯 Disponibilidad
 
-Busco mi primera oportunidad como **desarrollador junior** (full stack, frontend o backend) en **Barcelona o remoto**. Disponible para presencial, híbrido o teletrabajo.
+Busco mi primera oportunidad como **desarrollador junior** (full stack, frontend o backend), **100 % en remoto y a jornada completa**. Resido en Barcelona.
 
 📩 **[juancasano83@gmail.com](mailto:juancasano83@gmail.com)**
 
