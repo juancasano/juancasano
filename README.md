@@ -67,8 +67,9 @@ Tienda online completa que he desarrollado de principio a fin, en producción re
 
 ## 🎓 Formación
 
-- **Desarrollo web Back End** — CIFO L’Hospitalet · Inicio 3 dic. 2026 · 300 h
-  PHP, Laravel y MariaDB.
+- **Desarrollo web Back End (IFCD54) — Nivel 3** · Especialidad formativa
+  CIFO L’Hospitalet · Servei Públic d’Ocupació de Catalunya (SOC) · Inicio 3 dic. 2026 · Fin previsto 19 mar. 2027 · 300 h · Teleformación. Edición [FSE-PLURI-2-26](https://cifovirtual.cat/course/info.php?id=1742).
+  PHP estructurado y orientado a objetos, bases de datos con SQL y MariaDB, arquitectura MVC y desarrollo de aplicaciones completas. Laravel previsto para la edición.
 
 - ✅ **Servicios en la nube con Amazon Web Services (AWS)** — oct. – nov. 2026
   Fundació IDFO · Informática Avanzada · Formación ocupacional (40h)
