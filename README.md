@@ -15,7 +15,7 @@
 
 ### [ParteNova](https://github.com/juancasano/partenova) — Presupuestos y partes de trabajo
 
-Aplicación web instalable y Android para autónomos. Convierte presupuestos en partes con fotos, firma del cliente y PDF para compartir.
+App para autónomos. Se puede instalar desde el navegador y tiene una versión para Android. Convierte presupuestos en partes con fotos, firma del cliente y PDF para compartir.
 
 - **Angular, Capacitor, Laravel y MariaDB.**
 - **AWS EC2 y S3 privado**, con Docker Compose y enlaces temporales de descarga.
@@ -103,7 +103,7 @@ Busco mi primera oportunidad como **desarrollador junior** (full stack, frontend
 
 | Repo | Descripción |
 |------|-------------|
-| **[partenova](https://github.com/juancasano/partenova)** | App web y Android para presupuestos y partes firmados, desplegada en AWS |
+| **[partenova](https://github.com/juancasano/partenova)** | Presupuestos y partes firmados desde el navegador o en Android. Desplegada en AWS |
 | **[camiglobo](https://github.com/juancasano/camiglobo)** 🚀 | Reestructura MVC / demo de arquitectura del e-commerce (no es el deploy) |
 | **[aplicacionfitness-angular](https://github.com/juancasano/aplicacionfitness-angular)** 💪 | App Angular (TypeScript) de rutinas/ejercicios — versiones v1–v9 + Supabase |
 | **[juancasano.github.io](https://github.com/juancasano/juancasano.github.io)** 🌐 | Portafolio personal y CV descargable |
