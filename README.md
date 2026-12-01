@@ -21,7 +21,7 @@ App para autónomos. Se puede instalar desde el navegador y tiene una versión p
 - **AWS EC2 y S3 privado**, con Docker Compose y enlaces temporales de descarga.
 - **GitHub Actions** comprueba Laravel, Angular, el flujo en Chromium y la compilación de Android.
 
-**[Código y documentación](https://github.com/juancasano/partenova)** · **[Pruebas automatizadas](https://github.com/juancasano/partenova/actions/workflows/ci.yml)**
+**[Abrir ParteNova en la web](https://partepro.13-48-104-150.sslip.io/login)** · **[Descargar APK para Android](https://github.com/juancasano/partenova/releases/download/v1.4/ParteNova-1.4-e383264.apk)** · **[Código y documentación](https://github.com/juancasano/partenova)** · **[Pruebas automatizadas](https://github.com/juancasano/partenova/actions/workflows/ci.yml)**
 
 ### 🛍️ [Camiglobo Barcelona](https://github.com/juancasano/camiglobo) — E-commerce de camisetas personalizadas
 
@@ -71,8 +71,8 @@ Tienda online completa que he desarrollado de principio a fin, en producción re
   CIFO L’Hospitalet · Servei Públic d’Ocupació de Catalunya (SOC) · 3 dic. 2026 – 19 mar. 2027 · 300 h · Teleformación. Edición [FSE-PLURI-2-26](https://cifovirtual.cat/course/info.php?id=1742).
   PHP estructurado y orientado a objetos, SQL y MariaDB, arquitectura MVC con Laravel y desarrollo de aplicaciones web completas.
 
-- ✅ **Servicios en la nube con Amazon Web Services (AWS)** — oct. – nov. 2026
-  Fundació IDFO · Informática Avanzada · Formación ocupacional (40h)
+- ✅ **Servicios en la nube con AWS (nivel I)** — oct. – nov. 2026
+  Fundació IDFO · Conforcat · 40 h · Diploma de aprovechamiento
 
 - ✅ **Especialidad Front End Web Developer Nivel 4** (IFCD65)
   Pime Coneixement · Consorci per a la Formació Contínua de Catalunya (240h)
