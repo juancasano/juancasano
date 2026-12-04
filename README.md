@@ -29,11 +29,11 @@ Tienda online completa que he desarrollado de principio a fin, en producción re
 
 - **+100 productos** activos cargados dinámicamente desde MySQL
 - **Personalizador online interactivo** con Fabric.js (5 zonas, 20 fuentes, 16 efectos)
-- **Pasarela de pago PayPal** con verificación S2S anti-fraude
+- **Compra con cuenta o como invitado.** El servidor comprueba el cobro de PayPal y el panel permite confirmar los ingresos por Bizum.
 - **Sistema de usuarios** con login propio + Google OAuth
 - **Panel de administración propio** (productos, pedidos, clientes, biblioteca)
 - **Newsletter** con envío masivo (PHPMailer/SMTP)
-- **Seguridad multicapa** (18 capas: anti-SQLi/CSRF/XSS, BCRYPT, rate limiting, reCAPTCHA, CSP, HSTS, GDPR)
+- **Seguridad:** consultas preparadas, protección de formularios, contraseñas con bcrypt y límites de intentos.
 - **SEO técnico** completo (Sitemap XML, Schema.org, Search Console, Analytics)
 
 🔗 **[Ver en producción](https://camiglobo.com)** · **[Ver código / arquitectura](https://github.com/juancasano/camiglobo)** · **[Documentación técnica](https://juancasano.github.io/documentacion-camiglobo.html)**
