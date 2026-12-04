@@ -13,7 +13,7 @@
 
 ## 🚀 Proyectos destacados
 
-### [ParteNova](https://github.com/juancasano/partenova) — Presupuestos y partes de trabajo
+### [ParteNova](https://juancasano.github.io/partenova.html) — Presupuestos y partes de trabajo
 
 App para autónomos. Se puede instalar desde el navegador y tiene una versión para Android. Convierte presupuestos en partes con fotos, firma del cliente y PDF para compartir.
 
@@ -21,7 +21,7 @@ App para autónomos. Se puede instalar desde el navegador y tiene una versión p
 - **AWS EC2 y S3 privado**, con Docker Compose y enlaces temporales de descarga.
 - **GitHub Actions** comprueba Laravel, Angular, el flujo en Chromium y la compilación de Android.
 
-**[Abrir ParteNova en la web](https://partepro.13-48-104-150.sslip.io/login)** · **[Descargar APK para Android](https://github.com/juancasano/partenova/releases/download/v1.4/ParteNova-1.4-e383264.apk)** · **[Código y documentación](https://github.com/juancasano/partenova)** · **[Pruebas automatizadas](https://github.com/juancasano/partenova/actions/workflows/ci.yml)**
+**[Ver el proyecto y un parte firmado de ejemplo](https://juancasano.github.io/partenova.html)** · **[Abrir la aplicación](https://partepro.13-48-104-150.sslip.io/login)**
 
 ### 🛍️ [Camiglobo Barcelona](https://github.com/juancasano/camiglobo) — E-commerce de camisetas personalizadas
 
@@ -99,11 +99,11 @@ Busco mi primera oportunidad como **desarrollador junior** (full stack, frontend
 
 ---
 
-## 📂 Mis repositorios
+## 📂 Proyectos y repositorios
 
-| Repo | Descripción |
+| Proyecto | Descripción |
 |------|-------------|
-| **[partenova](https://github.com/juancasano/partenova)** | Presupuestos y partes firmados desde el navegador o en Android. Desplegada en AWS |
+| **[ParteNova · ficha del proyecto](https://juancasano.github.io/partenova.html)** | Presupuestos y partes firmados desde el navegador o en Android. Desplegada en AWS |
 | **[camiglobo](https://github.com/juancasano/camiglobo)** 🚀 | Reestructura MVC / demo de arquitectura del e-commerce (no es el deploy) |
 | **[aplicacionfitness-angular](https://github.com/juancasano/aplicacionfitness-angular)** 💪 | App Angular (TypeScript) de rutinas/ejercicios — versiones v1–v9 + Supabase |
 | **[juancasano.github.io](https://github.com/juancasano/juancasano.github.io)** 🌐 | Portafolio personal y CV descargable |
