@@ -38,6 +38,16 @@ Tienda online completa que he desarrollado de principio a fin, en producción re
 
 🔗 **[Ver en producción](https://camiglobo.com)** · **[Ver código / arquitectura](https://github.com/juancasano/camiglobo)** · **[Documentación técnica](https://juancasano.github.io/documentacion-camiglobo.html)**
 
+### Automatización del desarrollo e integración de IA
+
+Para revisar varios repositorios sin repetir los mismos pasos, desarrollé una **CLI de 31 comandos** en PowerShell, Python y JavaScript. Por ejemplo, puedo comprobar qué cambios faltan por guardar en cada rama, ejecutar pruebas y localizar errores.
+
+- Creé **24 flujos reutilizables (skills)** para asistentes de IA e integré herramientas mediante el protocolo MCP.
+- Automaticé tareas en el navegador con **Playwright** y en Android con **ADB**.
+- Añadí controles de permisos, gestión de errores y pruebas que comprueban los ejemplos de uso de los comandos.
+
+[Ver mi CV](https://juancasano.github.io/cv.html) · [Descargar el PDF](https://juancasano.github.io/cv-juan-manuel-casanova.pdf)
+
 ---
 
 ## 🛠️ Stack técnico
@@ -55,6 +65,8 @@ Tienda online completa que he desarrollado de principio a fin, en producción re
 ![AJAX](https://img.shields.io/badge/AJAX-0769AD?style=flat-square)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+
+**Automatización e IA** · PowerShell · Python · Playwright · ADB · MCP
 
 **Herramientas y despliegue**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
